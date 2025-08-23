@@ -4,5 +4,3 @@ class Question:
         self.answer = answer
 
 
-new_q = Question("capital", "mumbai")
-print(new_q.answer)
