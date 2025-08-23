@@ -6,6 +6,7 @@ This project demonstrates how classes and objects can be used to structure a sma
 ---
 
 ## 🚀 Features
+
 - Built with **OOP concepts** (`Question` and `QuizBrain` classes).
 - Loads questions dynamically from a `data.py` file.
 - Interactive **True/False quiz** in the terminal.
@@ -15,6 +16,7 @@ This project demonstrates how classes and objects can be used to structure a sma
 ---
 
 ## 📂 Project Structure
+
 quiz-game/
 │
 ├── main.py # Entry point for the game
@@ -34,7 +36,7 @@ quiz-game/
 2. Install Dependencies:
    pip install -r requirements.txt
 3. Run the Game:
-   python main.py 
+   python main.py
 
 🎮 Example Gameplay
 

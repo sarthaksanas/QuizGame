@@ -1,1 +1,1 @@
-python>=3.8
+# This project uses Python 3.8+ but no external libraries
